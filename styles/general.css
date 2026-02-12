@@ -1,0 +1,15 @@
+p {
+  /* for all the paragraphs */
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+body {
+  /*the style below will be inherited*/
+  font-family: roboto, arial;
+  margin: 0px;
+  padding-top: 80px;
+  padding-left: 96px;
+  padding-right: 24px;
+  background-color: rgb(248, 248, 248);
+}
